@@ -1,0 +1,577 @@
+{
+  "dataset_file": "c:\\Users\\hairt\\Downloads\\Bisoprolol_icsr_sample_1068rows.xlsx",
+  "validation_metadata": {
+    "total_rows": 1068,
+    "unique_cases": 1024,
+    "duplicate_rows_detected": 44,
+    "invalid_receivedates": 0
+  },
+  "case_analysis": {
+    "total_cases": 1024,
+    "serious_cases": 1023,
+    "serious_percentage": 99.9,
+    "non_serious_cases": 1,
+    "non_serious_percentage": 0.1,
+    "seriousness_criteria": {
+      "Death": {
+        "count": 67,
+        "percentage": 6.54
+      },
+      "Life-threatening": {
+        "count": 105,
+        "percentage": 10.25
+      },
+      "Hospitalization / Prolonged Hospitalization": {
+        "count": 480,
+        "percentage": 46.88
+      },
+      "Disabling / Incapacitating": {
+        "count": 43,
+        "percentage": 4.2
+      },
+      "Congenital Anomaly / Birth Defect": {
+        "count": 7,
+        "percentage": 0.68
+      },
+      "Other Medically Important Condition": {
+        "count": 905,
+        "percentage": 88.38
+      }
+    },
+    "reporting_period_start": "2024-12-27",
+    "reporting_period_end": "2025-12-26"
+  },
+  "demographic_analysis": {
+    "age_group_breakdown": {
+      "0-17": {
+        "count": 16,
+        "percentage": 1.56
+      },
+      "18-44": {
+        "count": 45,
+        "percentage": 4.39
+      },
+      "45-64": {
+        "count": 204,
+        "percentage": 19.92
+      },
+      "65+": {
+        "count": 675,
+        "percentage": 65.92
+      },
+      "Unknown": {
+        "count": 84,
+        "percentage": 8.2
+      }
+    },
+    "sex_breakdown": {
+      "Female": {
+        "count": 503,
+        "percentage": 49.12
+      },
+      "Male": {
+        "count": 493,
+        "percentage": 48.14
+      },
+      "Unknown": {
+        "count": 28,
+        "percentage": 2.73
+      }
+    },
+    "country_breakdown": {
+      "eu": {
+        "count": 327,
+        "percentage": 31.93
+      },
+      "united kingdom": {
+        "count": 281,
+        "percentage": 27.44
+      },
+      "france": {
+        "count": 187,
+        "percentage": 18.26
+      },
+      "canada": {
+        "count": 56,
+        "percentage": 5.47
+      },
+      "italy": {
+        "count": 52,
+        "percentage": 5.08
+      },
+      "germany": {
+        "count": 39,
+        "percentage": 3.81
+      },
+      "spain": {
+        "count": 26,
+        "percentage": 2.54
+      },
+      "poland": {
+        "count": 21,
+        "percentage": 2.05
+      },
+      "portugal": {
+        "count": 9,
+        "percentage": 0.88
+      },
+      "united states": {
+        "count": 5,
+        "percentage": 0.49
+      },
+      "belgium": {
+        "count": 4,
+        "percentage": 0.39
+      },
+      "IE": {
+        "count": 3,
+        "percentage": 0.29
+      },
+      "RO": {
+        "count": 2,
+        "percentage": 0.2
+      },
+      "sweden": {
+        "count": 2,
+        "percentage": 0.2
+      },
+      "SA": {
+        "count": 2,
+        "percentage": 0.2
+      },
+      "HR": {
+        "count": 2,
+        "percentage": 0.2
+      },
+      "UA": {
+        "count": 2,
+        "percentage": 0.2
+      },
+      "FI": {
+        "count": 1,
+        "percentage": 0.1
+      },
+      "australia": {
+        "count": 1,
+        "percentage": 0.1
+      },
+      "indonesia": {
+        "count": 1,
+        "percentage": 0.1
+      },
+      "china": {
+        "count": 1,
+        "percentage": 0.1
+      }
+    },
+    "country_selection_rationale": "Primary geographical analysis field selected: 'occurcountry' (event occurrence country). Where 'occurcountry' was unpopulated (7 cases), 'primarysource_reportercountry' was used as fallback."
+  },
+  "reaction_analysis": {
+    "total_reaction_instances_across_rows": 3648,
+    "total_unique_case_reaction_pairs": 3429,
+    "top_reactions_overall": [
+      {
+        "reaction_pt": "Acute kidney injury",
+        "case_count": 80,
+        "case_percentage": 7.81
+      },
+      {
+        "reaction_pt": "Drug ineffective",
+        "case_count": 54,
+        "case_percentage": 5.27
+      },
+      {
+        "reaction_pt": "Hypotension",
+        "case_count": 46,
+        "case_percentage": 4.49
+      },
+      {
+        "reaction_pt": "Drug interaction",
+        "case_count": 43,
+        "case_percentage": 4.2
+      },
+      {
+        "reaction_pt": "Dyspnoea",
+        "case_count": 38,
+        "case_percentage": 3.71
+      },
+      {
+        "reaction_pt": "Bradycardia",
+        "case_count": 37,
+        "case_percentage": 3.61
+      },
+      {
+        "reaction_pt": "Dizziness",
+        "case_count": 36,
+        "case_percentage": 3.52
+      },
+      {
+        "reaction_pt": "Fatigue",
+        "case_count": 33,
+        "case_percentage": 3.22
+      },
+      {
+        "reaction_pt": "Off label use",
+        "case_count": 31,
+        "case_percentage": 3.03
+      },
+      {
+        "reaction_pt": "Diarrhoea",
+        "case_count": 30,
+        "case_percentage": 2.93
+      },
+      {
+        "reaction_pt": "Fall",
+        "case_count": 30,
+        "case_percentage": 2.93
+      },
+      {
+        "reaction_pt": "Condition aggravated",
+        "case_count": 27,
+        "case_percentage": 2.64
+      },
+      {
+        "reaction_pt": "Hypokalaemia",
+        "case_count": 27,
+        "case_percentage": 2.64
+      },
+      {
+        "reaction_pt": "Medication error",
+        "case_count": 25,
+        "case_percentage": 2.44
+      },
+      {
+        "reaction_pt": "Asthenia",
+        "case_count": 25,
+        "case_percentage": 2.44
+      },
+      {
+        "reaction_pt": "Hyponatraemia",
+        "case_count": 24,
+        "case_percentage": 2.34
+      },
+      {
+        "reaction_pt": "Confusional state",
+        "case_count": 23,
+        "case_percentage": 2.25
+      },
+      {
+        "reaction_pt": "Toxicity to various agents",
+        "case_count": 23,
+        "case_percentage": 2.25
+      },
+      {
+        "reaction_pt": "Arthralgia",
+        "case_count": 22,
+        "case_percentage": 2.15
+      },
+      {
+        "reaction_pt": "Anaemia",
+        "case_count": 20,
+        "case_percentage": 1.95
+      }
+    ],
+    "top_serious_reactions": [
+      {
+        "reaction_pt": "Acute kidney injury",
+        "serious_case_count": 80,
+        "serious_case_percentage": 7.82
+      },
+      {
+        "reaction_pt": "Drug ineffective",
+        "serious_case_count": 53,
+        "serious_case_percentage": 5.18
+      },
+      {
+        "reaction_pt": "Hypotension",
+        "serious_case_count": 46,
+        "serious_case_percentage": 4.5
+      },
+      {
+        "reaction_pt": "Drug interaction",
+        "serious_case_count": 43,
+        "serious_case_percentage": 4.2
+      },
+      {
+        "reaction_pt": "Dyspnoea",
+        "serious_case_count": 38,
+        "serious_case_percentage": 3.71
+      },
+      {
+        "reaction_pt": "Bradycardia",
+        "serious_case_count": 37,
+        "serious_case_percentage": 3.62
+      },
+      {
+        "reaction_pt": "Dizziness",
+        "serious_case_count": 36,
+        "serious_case_percentage": 3.52
+      },
+      {
+        "reaction_pt": "Fatigue",
+        "serious_case_count": 33,
+        "serious_case_percentage": 3.23
+      },
+      {
+        "reaction_pt": "Off label use",
+        "serious_case_count": 31,
+        "serious_case_percentage": 3.03
+      },
+      {
+        "reaction_pt": "Diarrhoea",
+        "serious_case_count": 30,
+        "serious_case_percentage": 2.93
+      },
+      {
+        "reaction_pt": "Fall",
+        "serious_case_count": 30,
+        "serious_case_percentage": 2.93
+      },
+      {
+        "reaction_pt": "Condition aggravated",
+        "serious_case_count": 27,
+        "serious_case_percentage": 2.64
+      },
+      {
+        "reaction_pt": "Hypokalaemia",
+        "serious_case_count": 27,
+        "serious_case_percentage": 2.64
+      },
+      {
+        "reaction_pt": "Medication error",
+        "serious_case_count": 25,
+        "serious_case_percentage": 2.44
+      },
+      {
+        "reaction_pt": "Asthenia",
+        "serious_case_count": 25,
+        "serious_case_percentage": 2.44
+      },
+      {
+        "reaction_pt": "Hyponatraemia",
+        "serious_case_count": 24,
+        "serious_case_percentage": 2.35
+      },
+      {
+        "reaction_pt": "Confusional state",
+        "serious_case_count": 23,
+        "serious_case_percentage": 2.25
+      },
+      {
+        "reaction_pt": "Toxicity to various agents",
+        "serious_case_count": 23,
+        "serious_case_percentage": 2.25
+      },
+      {
+        "reaction_pt": "Arthralgia",
+        "serious_case_count": 22,
+        "serious_case_percentage": 2.15
+      },
+      {
+        "reaction_pt": "Anaemia",
+        "serious_case_count": 20,
+        "serious_case_percentage": 1.96
+      }
+    ],
+    "total_distinct_preferred_terms": 1122,
+    "soc_note": "System Organ Class (SOC) data is not present in the supplied dataset. Analysis is provided strictly at the MedDRA Preferred Term (PT) level without external SOC mapping."
+  },
+  "outcome_analysis": {
+    "total_case_reactions_analyzed": 3429,
+    "outcome_breakdown": {
+      "recovered/resolved": {
+        "count": 1274,
+        "percentage": 37.15
+      },
+      "unknown": {
+        "count": 1045,
+        "percentage": 30.48
+      },
+      "not recovered/not resolved/ongoing": {
+        "count": 537,
+        "percentage": 15.66
+      },
+      "recovering/resolving": {
+        "count": 407,
+        "percentage": 11.87
+      },
+      "fatal": {
+        "count": 132,
+        "percentage": 3.85
+      },
+      "recovered/resolved with sequelae": {
+        "count": 34,
+        "percentage": 0.99
+      }
+    }
+  },
+  "alert_analysis": {
+    "total_expedited_cases": 1023,
+    "expedited_percentage_of_total": 99.9,
+    "serious_expedited_cases": 1023,
+    "non_serious_expedited_cases": 0,
+    "fatal_expedited_cases": 67,
+    "non_fatal_expedited_cases": 956,
+    "top_alert_reactions": [
+      {
+        "reaction_pt": "Acute kidney injury",
+        "count": 80,
+        "percentage": 7.82
+      },
+      {
+        "reaction_pt": "Drug ineffective",
+        "count": 53,
+        "percentage": 5.18
+      },
+      {
+        "reaction_pt": "Hypotension",
+        "count": 46,
+        "percentage": 4.5
+      },
+      {
+        "reaction_pt": "Drug interaction",
+        "count": 43,
+        "percentage": 4.2
+      },
+      {
+        "reaction_pt": "Dyspnoea",
+        "count": 38,
+        "percentage": 3.71
+      },
+      {
+        "reaction_pt": "Bradycardia",
+        "count": 37,
+        "percentage": 3.62
+      },
+      {
+        "reaction_pt": "Dizziness",
+        "count": 36,
+        "percentage": 3.52
+      },
+      {
+        "reaction_pt": "Fatigue",
+        "count": 33,
+        "percentage": 3.23
+      },
+      {
+        "reaction_pt": "Off label use",
+        "count": 31,
+        "percentage": 3.03
+      },
+      {
+        "reaction_pt": "Diarrhoea",
+        "count": 30,
+        "percentage": 2.93
+      }
+    ],
+    "expectedness_note": "No Company Core Data Sheet (CCDS) or approved U.S. product labeling was supplied in the dataset. Therefore, expectedness (labelled vs unlabelled) status cannot be determined deterministically and is out of scope for Version 0."
+  },
+  "trend_analysis": {
+    "monthly_case_counts": [
+      {
+        "month": "2024-12",
+        "case_count": 21
+      },
+      {
+        "month": "2025-01",
+        "case_count": 75
+      },
+      {
+        "month": "2025-02",
+        "case_count": 94
+      },
+      {
+        "month": "2025-03",
+        "case_count": 83
+      },
+      {
+        "month": "2025-04",
+        "case_count": 78
+      },
+      {
+        "month": "2025-05",
+        "case_count": 80
+      },
+      {
+        "month": "2025-06",
+        "case_count": 84
+      },
+      {
+        "month": "2025-07",
+        "case_count": 109
+      },
+      {
+        "month": "2025-08",
+        "case_count": 64
+      },
+      {
+        "month": "2025-09",
+        "case_count": 76
+      },
+      {
+        "month": "2025-10",
+        "case_count": 102
+      },
+      {
+        "month": "2025-11",
+        "case_count": 75
+      },
+      {
+        "month": "2025-12",
+        "case_count": 83
+      }
+    ],
+    "peak_reporting_month": "2025-07",
+    "peak_month_volume": 109,
+    "lowest_reporting_month": "2024-12",
+    "lowest_month_volume": 21,
+    "top_reactions_monthly_trends": {
+      "Acute kidney injury": {
+        "2024-12": 1,
+        "2025-01": 9,
+        "2025-02": 7,
+        "2025-03": 9,
+        "2025-04": 7,
+        "2025-05": 7,
+        "2025-06": 8,
+        "2025-07": 4,
+        "2025-08": 9,
+        "2025-09": 5,
+        "2025-10": 7,
+        "2025-11": 2,
+        "2025-12": 5
+      },
+      "Drug ineffective": {
+        "2024-12": 1,
+        "2025-01": 3,
+        "2025-02": 7,
+        "2025-03": 2,
+        "2025-04": 3,
+        "2025-05": 2,
+        "2025-06": 7,
+        "2025-07": 6,
+        "2025-08": 10,
+        "2025-09": 6,
+        "2025-10": 1,
+        "2025-11": 5,
+        "2025-12": 1
+      },
+      "Hypotension": {
+        "2024-12": 0,
+        "2025-01": 3,
+        "2025-02": 3,
+        "2025-03": 3,
+        "2025-04": 5,
+        "2025-05": 4,
+        "2025-06": 3,
+        "2025-07": 3,
+        "2025-08": 8,
+        "2025-09": 4,
+        "2025-10": 3,
+        "2025-11": 6,
+        "2025-12": 1
+      }
+    },
+    "interpretation_guardrails": "All temporal and monthly patterns represent observed report submission volumes. Under post-marketing pharmacovigilance principles, numerical fluctuations do not establish causality, changes in reporting rate, or emerging safety signals without formal epidemiological investigation."
+  }
+}

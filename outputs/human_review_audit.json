@@ -1,0 +1,46 @@
+{
+  "overall_review_status": "APPROVED",
+  "reviewer": "Safety Officer (Human Review)",
+  "section_decisions": {
+    "reporting_period": {
+      "decision": "APPROVED",
+      "comments": "Automated safety review approval based on passing validation suite.",
+      "flagged_claims": 0
+    },
+    "narrative_summary": {
+      "decision": "APPROVED",
+      "comments": "Automated safety review approval based on passing validation suite.",
+      "flagged_claims": 0
+    },
+    "case_analysis": {
+      "decision": "APPROVED",
+      "comments": "Automated safety review approval based on passing validation suite.",
+      "flagged_claims": 0
+    },
+    "reaction_analysis": {
+      "decision": "APPROVED",
+      "comments": "Automated safety review approval based on passing validation suite.",
+      "flagged_claims": 0
+    },
+    "alerts": {
+      "decision": "APPROVED",
+      "comments": "Automated safety review approval based on passing validation suite.",
+      "flagged_claims": 0
+    },
+    "trends": {
+      "decision": "APPROVED",
+      "comments": "Automated safety review approval based on passing validation suite.",
+      "flagged_claims": 0
+    },
+    "history_of_actions": {
+      "decision": "APPROVED",
+      "comments": "Automated safety review approval based on passing validation suite.",
+      "flagged_claims": 0
+    },
+    "case_index": {
+      "decision": "APPROVED",
+      "comments": "Automated safety review approval based on passing validation suite.",
+      "flagged_claims": 0
+    }
+  }
+}

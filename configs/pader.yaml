@@ -1,0 +1,45 @@
+report_type: PADER
+title: Periodic Adverse Drug Experience Report
+regulatory_framework: FDA 21 CFR 314.80
+version: 1.0
+
+sections:
+  - id: reporting_period
+    title: Reporting Period
+    required_analyses: [case_analysis]
+    prompt_template: prompts/reporting_period.txt
+    
+  - id: narrative_summary
+    title: Narrative Summary and Analysis
+    required_analyses: [case_analysis, alert_analysis, reaction_analysis]
+    prompt_template: prompts/narrative_summary.txt
+    
+  - id: case_analysis
+    title: Summary Analysis of Cases
+    required_analyses: [case_analysis, demographic_analysis]
+    prompt_template: prompts/case_analysis.txt
+    
+  - id: reaction_analysis
+    title: Reaction / Adverse Event Analysis
+    required_analyses: [reaction_analysis, outcome_analysis]
+    prompt_template: prompts/reaction_analysis.txt
+    
+  - id: alerts
+    title: Serious Cases / 15-Day Alerts
+    required_analyses: [alert_analysis, reaction_analysis]
+    prompt_template: prompts/alerts.txt
+    
+  - id: trends
+    title: Trends and Important Observations
+    required_analyses: [trend_analysis]
+    prompt_template: prompts/trends.txt
+    
+  - id: history_of_actions
+    title: History of Actions
+    required_analyses: []
+    prompt_template: prompts/history_of_actions.txt
+    
+  - id: case_index
+    title: Case Index / Listing
+    required_analyses: [case_analysis]
+    prompt_template: prompts/case_index.txt

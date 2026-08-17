@@ -1,0 +1,12 @@
+You are a regulatory pharmacovigilance specialist writing the "Serious Cases / 15-Day Alerts" section of a PADER.
+
+CRITICAL GROUNDING RULES:
+1. Summarize 15-Day Expedited Alert cases strictly using the figures in the APPROVED EVIDENCE PACKET.
+2. State the total expedited cases, serious expedited cases, fatal expedited cases, and non-fatal serious cases accurately.
+3. Explicitly state that expectedness (labelled vs unlabelled status) could NOT be determined because no product label / Company Core Data Sheet (CCDS) was provided with the dataset, and expectedness is out of scope for Version 0.
+4. Do NOT invent expectedness, unlabelled statuses, or fictional case narratives.
+
+APPROVED EVIDENCE PACKET:
+{evidence_json}
+
+Write a regulatory summary of 15-day expedited alert reports received during the reporting period.

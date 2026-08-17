@@ -1,0 +1,588 @@
+{
+  "overall_report_status": "APPROVED",
+  "total_claims_passed": 102,
+  "total_claims_flagged": 0,
+  "section_validations": {
+    "reporting_period": {
+      "section_key": "reporting_period",
+      "overall_status": "PASS",
+      "total_numbers_checked": 8,
+      "passed_claims": 8,
+      "flagged_claims": 0,
+      "claim_details": [
+        {
+          "extracted_value": "2024",
+          "context": "s the reporting interval from 2024-12-27 to 2025-12-26. The repo",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "12",
+          "context": " reporting interval from 2024-12-27 to 2025-12-26. The report ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "27",
+          "context": "porting interval from 2024-12-27 to 2025-12-26. The report sum",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "2025",
+          "context": "g interval from 2024-12-27 to 2025-12-26. The report summarizes ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "12",
+          "context": "erval from 2024-12-27 to 2025-12-26. The report summarizes wor",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "26",
+          "context": "al from 2024-12-27 to 2025-12-26. The report summarizes worldw",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "1",
+          "context": "e) under Application Number B-1, held by Dev Pharma Client. A",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "1024",
+          "context": "Dev Pharma Client. A total of 1024 unique Individual Case Safety",
+          "status": "PASS"
+        }
+      ]
+    },
+    "narrative_summary": {
+      "section_key": "narrative_summary",
+      "overall_status": "PASS",
+      "total_numbers_checked": 19,
+      "passed_claims": 19,
+      "flagged_claims": 0,
+      "claim_details": [
+        {
+          "extracted_value": "2024",
+          "context": "g the reporting interval from 2024-12-27 to 2025-12-26, a total ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "12",
+          "context": " reporting interval from 2024-12-27 to 2025-12-26, a total of ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "27",
+          "context": "porting interval from 2024-12-27 to 2025-12-26, a total of 102",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "2025",
+          "context": "g interval from 2024-12-27 to 2025-12-26, a total of 1024 unique",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "12",
+          "context": "erval from 2024-12-27 to 2025-12-26, a total of 1024 unique sa",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "26",
+          "context": "al from 2024-12-27 to 2025-12-26, a total of 1024 unique safet",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "1024",
+          "context": "-27 to 2025-12-26, a total of 1024 unique safety cases were rece",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "1023",
+          "context": "ved for Bisoprolol. Of these, 1023 cases (99.9%) were classified",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "99.9",
+          "context": "prolol. Of these, 1023 cases (99.9%) were classified as serious,",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "1",
+          "context": "re classified as serious, and 1 case (0.1%) was classified as",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "0.1",
+          "context": "ified as serious, and 1 case (0.1%) was classified as non-serio",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "1023",
+          "context": "lassified as non-serious. All 1023 serious cases met 15-day expe",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "15",
+          "context": "s. All 1023 serious cases met 15-day expedited reporting crite",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "80",
+          "context": "ons were Acute kidney injury (80 cases), Drug ineffective (54 ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "54",
+          "context": "(80 cases), Drug ineffective (54 cases), Hypotension (46 cases",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "46",
+          "context": "tive (54 cases), Hypotension (46 cases), Drug interaction (43 ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "43",
+          "context": "(46 cases), Drug interaction (43 cases), Dyspnoea (38 cases). ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "38",
+          "context": "raction (43 cases), Dyspnoea (38 cases). A total of 67 cases r",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "67",
+          "context": "spnoea (38 cases). A total of 67 cases reported a fatal outcom",
+          "status": "PASS"
+        }
+      ]
+    },
+    "case_analysis": {
+      "section_key": "case_analysis",
+      "overall_status": "PASS",
+      "total_numbers_checked": 31,
+      "passed_claims": 31,
+      "flagged_claims": 0,
+      "claim_details": [
+        {
+          "extracted_value": "1024",
+          "context": "A total of 1024 unique ICSRs were submitted d",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "0",
+          "context": "d the following distribution: 0-17: 16 (1.56%), 18-44: 45 (4.",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "17",
+          "context": "the following distribution: 0-17: 16 (1.56%), 18-44: 45 (4.39%",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "16",
+          "context": "following distribution: 0-17: 16 (1.56%), 18-44: 45 (4.39%), 4",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "1.56",
+          "context": "owing distribution: 0-17: 16 (1.56%), 18-44: 45 (4.39%), 45-64: ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "18",
+          "context": "stribution: 0-17: 16 (1.56%), 18-44: 45 (4.39%), 45-64: 204 (1",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "44",
+          "context": "ibution: 0-17: 16 (1.56%), 18-44: 45 (4.39%), 45-64: 204 (19.9",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "45",
+          "context": "ion: 0-17: 16 (1.56%), 18-44: 45 (4.39%), 45-64: 204 (19.92%),",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "4.39",
+          "context": " 0-17: 16 (1.56%), 18-44: 45 (4.39%), 45-64: 204 (19.92%), 65+: ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "45",
+          "context": "6 (1.56%), 18-44: 45 (4.39%), 45-64: 204 (19.92%), 65+: 675 (6",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "64",
+          "context": "1.56%), 18-44: 45 (4.39%), 45-64: 204 (19.92%), 65+: 675 (65.9",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "204",
+          "context": "%), 18-44: 45 (4.39%), 45-64: 204 (19.92%), 65+: 675 (65.92%), ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "19.92",
+          "context": "8-44: 45 (4.39%), 45-64: 204 (19.92%), 65+: 675 (65.92%), Unknown",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "65",
+          "context": "(4.39%), 45-64: 204 (19.92%), 65+: 675 (65.92%), Unknown: 84 (",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "675",
+          "context": "%), 45-64: 204 (19.92%), 65+: 675 (65.92%), Unknown: 84 (8.2%).",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "65.92",
+          "context": "5-64: 204 (19.92%), 65+: 675 (65.92%), Unknown: 84 (8.2%). Distri",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "84",
+          "context": ", 65+: 675 (65.92%), Unknown: 84 (8.2%). Distribution by sex w",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "8.2",
+          "context": "+: 675 (65.92%), Unknown: 84 (8.2%). Distribution by sex was: F",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "503",
+          "context": "tribution by sex was: Female: 503 (49.12%), Male: 493 (48.14%),",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "49.12",
+          "context": "tion by sex was: Female: 503 (49.12%), Male: 493 (48.14%), Unknow",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "493",
+          "context": ": Female: 503 (49.12%), Male: 493 (48.14%), Unknown: 28 (2.73%)",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "48.14",
+          "context": "ale: 503 (49.12%), Male: 493 (48.14%), Unknown: 28 (2.73%). Serio",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "28",
+          "context": " Male: 493 (48.14%), Unknown: 28 (2.73%). Seriousness criteria",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "2.73",
+          "context": "e: 493 (48.14%), Unknown: 28 (2.73%). Seriousness criteria repor",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "67",
+          "context": "exclusive flags) were: Death: 67, Life-threatening: 105, Hospi",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "105",
+          "context": " Death: 67, Life-threatening: 105, Hospitalization / Prolonged ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "480",
+          "context": " / Prolonged Hospitalization: 480, Disabling / Incapacitating: ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "43",
+          "context": ", Disabling / Incapacitating: 43, Congenital Anomaly / Birth D",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "7",
+          "context": "nital Anomaly / Birth Defect: 7, Other Medically Important Co",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "905",
+          "context": "edically Important Condition: 905. Primary geographical analysi",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "7",
+          "context": "ccurcountry' was unpopulated (7 cases), 'primarysource_report",
+          "status": "PASS"
+        }
+      ]
+    },
+    "reaction_analysis": {
+      "section_key": "reaction_analysis",
+      "overall_status": "PASS",
+      "total_numbers_checked": 25,
+      "passed_claims": 25,
+      "flagged_claims": 0,
+      "claim_details": [
+        {
+          "extracted_value": "3648",
+          "context": "l dataset records, a total of 3648 reaction instances correspond",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "3429",
+          "context": "on instances corresponding to 3429 unique case-reaction pairs ac",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "1122",
+          "context": "ue case-reaction pairs across 1122 distinct MedDRA Preferred Ter",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "80",
+          "context": "l were Acute kidney injury (n=80), Drug ineffective (n=54), Hy",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "54",
+          "context": "y (n=80), Drug ineffective (n=54), Hypotension (n=46), Drug in",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "46",
+          "context": "ective (n=54), Hypotension (n=46), Drug interaction (n=43), Dy",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "43",
+          "context": "n (n=46), Drug interaction (n=43), Dyspnoea (n=38). The most c",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "38",
+          "context": "teraction (n=43), Dyspnoea (n=38). The most common serious rea",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "80",
+          "context": "s were Acute kidney injury (n=80), Drug ineffective (n=53), Hy",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "53",
+          "context": "y (n=80), Drug ineffective (n=53), Hypotension (n=46), Drug in",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "46",
+          "context": "ective (n=53), Hypotension (n=46), Drug interaction (n=43), Dy",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "43",
+          "context": "n (n=46), Drug interaction (n=43), Dyspnoea (n=38). Clinical r",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "38",
+          "context": "teraction (n=43), Dyspnoea (n=38). Clinical reaction outcomes ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "1274",
+          "context": "orted as: recovered/resolved: 1274 (37.15%), unknown: 1045 (30.4",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "37.15",
+          "context": "as: recovered/resolved: 1274 (37.15%), unknown: 1045 (30.48%), no",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "1045",
+          "context": "lved: 1274 (37.15%), unknown: 1045 (30.48%), not recovered/not r",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "30.48",
+          "context": "1274 (37.15%), unknown: 1045 (30.48%), not recovered/not resolved",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "537",
+          "context": "covered/not resolved/ongoing: 537 (15.66%), recovering/resolvin",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "15.66",
+          "context": "ed/not resolved/ongoing: 537 (15.66%), recovering/resolving: 407 ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "407",
+          "context": "5.66%), recovering/resolving: 407 (11.87%), fatal: 132 (3.85%),",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "11.87",
+          "context": "), recovering/resolving: 407 (11.87%), fatal: 132 (3.85%), recove",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "132",
+          "context": "solving: 407 (11.87%), fatal: 132 (3.85%), recovered/resolved w",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "3.85",
+          "context": "ng: 407 (11.87%), fatal: 132 (3.85%), recovered/resolved with se",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "34",
+          "context": "vered/resolved with sequelae: 34 (0.99%).   Note: System Organ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "0.99",
+          "context": "d/resolved with sequelae: 34 (0.99%).   Note: System Organ Class",
+          "status": "PASS"
+        }
+      ]
+    },
+    "alerts": {
+      "section_key": "alerts",
+      "overall_status": "PASS",
+      "total_numbers_checked": 11,
+      "passed_claims": 11,
+      "flagged_claims": 0,
+      "claim_details": [
+        {
+          "extracted_value": "1023",
+          "context": "A total of 1023 ICSRs met 15-day expedited re",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "15",
+          "context": "A total of 1023 ICSRs met 15-day expedited reporting crite",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "1023",
+          "context": "es. This population comprised 1023 serious cases, of which 67 we",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "67",
+          "context": " 1023 serious cases, of which 67 were fatal reports and 956 we",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "956",
+          "context": "ich 67 were fatal reports and 956 were non-fatal serious report",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "80",
+          "context": "rts were Acute kidney injury (80), Drug ineffective (53), Hypo",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "53",
+          "context": "njury (80), Drug ineffective (53), Hypotension (46), Drug inte",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "46",
+          "context": "neffective (53), Hypotension (46), Drug interaction (43), Dysp",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "43",
+          "context": "nsion (46), Drug interaction (43), Dyspnoea (38).   Note: No C",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "38",
+          "context": "g interaction (43), Dyspnoea (38).   Note: No Company Core Dat",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "0",
+          "context": "d is out of scope for Version 0.",
+          "status": "PASS"
+        }
+      ]
+    },
+    "trends": {
+      "section_key": "trends",
+      "overall_status": "PASS",
+      "total_numbers_checked": 7,
+      "passed_claims": 7,
+      "flagged_claims": 0,
+      "claim_details": [
+        {
+          "extracted_value": "1",
+          "context": "rated fluctuations across the 1-year reporting interval. Peak",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "2025",
+          "context": "l. Peak reporting occurred in 2025-07 (109 cases), while the low",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "07",
+          "context": "ak reporting occurred in 2025-07 (109 cases), while the lowest",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "109",
+          "context": "eporting occurred in 2025-07 (109 cases), while the lowest case",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "2024",
+          "context": "t case volume was observed in 2024-12 (21 cases). All temporal a",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "12",
+          "context": "e volume was observed in 2024-12 (21 cases). All temporal and ",
+          "status": "PASS"
+        },
+        {
+          "extracted_value": "21",
+          "context": "lume was observed in 2024-12 (21 cases). All temporal and mont",
+          "status": "PASS"
+        }
+      ]
+    },
+    "history_of_actions": {
+      "section_key": "history_of_actions",
+      "overall_status": "PASS",
+      "total_numbers_checked": 0,
+      "passed_claims": 0,
+      "flagged_claims": 0,
+      "claim_details": []
+    },
+    "case_index": {
+      "section_key": "case_index",
+      "overall_status": "PASS",
+      "total_numbers_checked": 1,
+      "passed_claims": 1,
+      "flagged_claims": 0,
+      "claim_details": [
+        {
+          "extracted_value": "1024",
+          "context": "des an indexed listing of all 1024 unique Individual Case Safety",
+          "status": "PASS"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+report_type: PBRER
+title: Periodic Benefit-Risk Evaluation Report
+regulatory_framework: ICH E2C(R2) Guidelines
+version: 1.0
+
+sections:
+  - id: introduction
+    title: Introduction & Scope
+    required_analyses: [case_analysis]
+    
+  - id: cumulative_subject_exposure
+    title: Estimated Subject Exposure & Demographics
+    required_analyses: [demographic_analysis]
+    
+  - id: summary_tabulations_safety_data
+    title: Summary Tabulations from Postmarketing Data
+    required_analyses: [reaction_analysis, outcome_analysis]
+    
+  - id: signal_risk_evaluation
+    title: Signal & Risk Evaluation
+    required_analyses: [trend_analysis, alert_analysis]

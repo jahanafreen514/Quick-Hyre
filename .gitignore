@@ -1,0 +1,5 @@
+﻿.env
+venv/
+__pycache__/
+*.pyc
+Bisoprolol_icsr_sample_1068rows.xlsx
